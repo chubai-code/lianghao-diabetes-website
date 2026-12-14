@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b2c">
+<title>梁浩｜糖尿病健康管理</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap');
+:root{--bg:#071521;--panel:#0c2232;--panel2:#102b3d;--cyan:#54e3df;--blue:#68a9ff;--muted:#9ab0bd;--white:#f4fbff;--line:rgba(160,220,235,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans","Noto Sans SC",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 8%,rgba(27,142,174,.2),transparent 34%),radial-gradient(ellipse at 5% 65%,rgba(30,102,160,.17),transparent 36%),linear-gradient(135deg,#06131e,#081c2b 55%,#071521)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;opacity:.15;pointer-events:none;background-image:linear-gradient(rgba(123,201,220,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(123,201,220,.12) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 44px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}.brand-mark{width:38px;height:38px;border:1px solid rgba(84,227,223,.6);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:22px;box-shadow:0 0 25px #54e3df22}
+.navlinks{display:flex;gap:30px;color:#b7cbd5;font-size:14px}.navlinks a:hover{color:var(--cyan)}.nav-cta,.btn{border:1px solid rgba(84,227,223,.5);padding:11px 18px;border-radius:999px;color:var(--cyan);font-size:13px;background:rgba(84,227,223,.06);transition:.25s}.nav-cta:hover,.btn:hover{background:var(--cyan);color:#06202b;box-shadow:0 0 28px #54e3df55}
+.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:65px 0 85px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:12px;letter-spacing:2px;text-transform:uppercase;border:1px solid #54e3df44;border-radius:99px;padding:9px 14px;background:#54e3df0c}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(46px,6.3vw,78px);line-height:1.08;letter-spacing:-3px;margin:27px 0 18px;font-weight:900}h1 span{display:block;color:transparent;background:linear-gradient(100deg,var(--cyan),#8bbcff 75%);background-clip:text}
+.hero p{max-width:550px;color:#a9bfcb;line-height:2;font-size:15px}.hero-actions{display:flex;gap:14px;align-items:center;margin-top:32px}.btn.primary{background:linear-gradient(100deg,#54e3df,#78bfff);color:#06202b;border:0;font-weight:800;padding:14px 22px}.btn.ghost{padding:13px 22px}
+.metrics{display:flex;gap:34px;margin-top:52px}.metric strong{font-size:27px;display:block;color:#e9fbff}.metric small{color:#819aa8;font-size:11px;letter-spacing:1px}
+.visual{height:510px;position:relative;display:grid;place-items:center}.orb{width:min(410px,85%);aspect-ratio:1;border-radius:50%;border:1px solid #54e3df33;background:radial-gradient(circle at 50% 45%,#1c536355,#0b2638aa 58%,transparent 70%);box-shadow:inset 0 0 65px #54e3df13,0 0 100px #2ba9b522;position:relative;display:grid;place-items:center}
+.orb:before,.orb:after{content:"";position:absolute;border:1px solid #62dfe044;border-radius:50%;inset:-28px;animation:spin 22s linear infinite}.orb:after{inset:-57px;border-style:dashed;opacity:.55;animation-direction:reverse;animation-duration:36s}
+@keyframes spin{to{transform:rotate(360deg)}}.heart{font-size:140px;filter:drop-shadow(0 0 28px #54e3df88);color:#a8f8f3;position:relative}.pulse{position:absolute;left:8%;right:8%;top:51%;height:2px;background:linear-gradient(90deg,transparent,#54e3df,transparent);box-shadow:0 0 20px #54e3df;opacity:.8}.pulse:after{content:"";position:absolute;left:38%;top:-22px;width:170px;height:45px;border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);transform:skewX(-28deg);clip-path:polygon(0 0,40% 0,52% 100%,64% 0,100% 0,100% 5%,66% 5%,53% 100%,39% 5%,0 5%)}
+.float-card{position:absolute;padding:15px 18px;border:1px solid #8de8e544;border-radius:16px;background:linear-gradient(135deg,#123348dd,#0a1c2add);backdrop-filter:blur(14px);box-shadow:0 18px 55px #0005}.float-card b{font-size:17px;display:block}.float-card small{color:#8faab8;font-size:11px}.fc1{top:65px;right:-2px}.fc2{bottom:65px;left:-12px}.fc-icon{color:var(--cyan);font-size:20px;margin-bottom:7px}
+.section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:2.5px}.section h2{font-size:clamp(30px,4vw,45px);margin:12px 0 0;letter-spacing:-1px}.section-head p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.9}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#102b3dba,#0a1d2bbd);border:1px solid var(--line);border-radius:20px;padding:27px;transition:.3s;position:relative;overflow:hidden}.card:hover{transform:translateY(-6px);border-color:#54e3df66;box-shadow:0 20px 55px #0003}.card:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#54e3df0b;right:-55px;top:-55px}.card-icon{width:46px;height:46px;border-radius:14px;background:#54e3df14;border:1px solid #54e3df33;display:grid;place-items:center;color:var(--cyan);font-size:22px}.card h3{font-size:18px;margin:21px 0 10px}.card p{color:#96adba;font-size:13px;line-height:1.9;margin:0}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}.profile-art{min-height:390px;border-radius:28px;border:1px solid #54e3df33;background:radial-gradient(circle at 50% 38%,#2c7180aa,transparent 43%),linear-gradient(145deg,#12374b,#0a1d2b);display:grid;place-items:center;position:relative;overflow:hidden}.profile-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #8be8e533;border-radius:50%;box-shadow:0 0 0 35px #8be8e508,0 0 0 70px #8be8e505}.avatar{width:160px;height:160px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#8ff4e8,#4b9fb5);color:#082332;font-size:62px;font-weight:900;box-shadow:0 0 60px #54e3df55;z-index:1}.profile-tag{position:absolute;bottom:25px;left:25px;color:#b6d0db;font-size:11px;letter-spacing:2px}.about-copy h2{font-size:42px;margin:12px 0}.about-copy>p{color:#a1b7c3;line-height:2;font-size:14px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}.fact{padding:15px;border-left:2px solid var(--cyan);background:#102b3d88}.fact b{display:block;font-size:13px}.fact span{font-size:11px;color:#8ea7b5}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:24px;border-top:1px solid #54e3df66;background:linear-gradient(180deg,#102b3d88,transparent);border-radius:0 0 16px 16px}.step-num{font-size:12px;color:var(--cyan);letter-spacing:2px}.step h3{font-size:17px}.step p{font-size:13px;line-height:1.9;color:#95adba}
+.quote{padding:45px;border-radius:25px;background:linear-gradient(110deg,#10384a,#10283b 70%);border:1px solid #54e3df33;position:relative;overflow:hidden}.quote:after{content:"“";position:absolute;right:35px;top:-50px;font-size:220px;color:#54e3df12;font-family:Georgia}.quote h2{max-width:750px;font-size:clamp(24px,3.4vw,38px);line-height:1.5;margin:0}.quote p{color:#8faab8;font-size:12px;margin-bottom:0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.contact-box{border:1px solid var(--line);background:#0c2232;padding:28px;border-radius:20px}.contact-box label{display:block;font-size:12px;color:#a7bec9;margin:15px 0 7px}.contact-box input,.contact-box textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #27475a;background:#071a27;color:white;font:inherit;outline:none}.contact-box input:focus,.contact-box textarea:focus{border-color:var(--cyan)}.contact-box textarea{min-height:90px;resize:vertical}.contact-box button{margin-top:16px;width:100%;padding:14px;border:0;border-radius:10px;background:linear-gradient(90deg,var(--cyan),#80bfff);font-weight:800;color:#06202b;cursor:pointer}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#718b99;font-size:11px;display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
+.disclaimer{font-size:11px!important;color:#6f8997!important;line-height:1.8}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:55px}.visual{height:390px}.orb{width:290px}.heart{font-size:100px}.fc1{right:0;top:20px}.fc2{left:0;bottom:20px}.metrics{gap:20px}.grid3,.timeline{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr;gap:28px}.profile-art{min-height:300px}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:16px}.quote{padding:30px 24px}footer{display:block}footer span{display:block;margin:8px 0}}
+</style>
+</head>
+<body>
+<!-- 以下代码请放入前端html文件的body内 -->
+<script src="https://agi-dev-platform-web.cdn.bcebos.com/ai_apaas/embed/output/embedLiteSDK.js?responseExpires=0&t=1797257225500"></script>
+<script>
+   new EmbedLiteSDK({appId: '7b97601d-3b07-410f-8812-eb85130837d6', code: 'embedTGSxCJgaYsNzZa2odOLI'});
+</script>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#home"><span class="brand-mark">✚</span><span>LIANG HAO <small style="display:block;color:#7895a4;font-size:9px;letter-spacing:2px;font-weight:500">DIABETES CARE</small></span></a>
+  <div class="navlinks"><a href="#about">关于我</a><a href="#services">专业方向</a><a href="#science">健康科普</a><a href="#contact">联系我</a></div>
+  <a class="nav-cta" href="#contact">预约健康交流 ↗</a>
+</nav>
+
+<main id="home">
+<section class="hero">
+ <div class="hero-copy reveal">
+  <div class="eyebrow"><i class="dot"></i> DIABETES · HEALTH · FUTURE</div>
+  <h1>让健康管理<br><span>更科学，也更有温度。</span></h1>
+  <p>你好，我是梁浩。这里关注糖尿病健康管理、科学饮食、运动干预与长期健康教育。用清晰易懂的知识，陪伴每一个认真对待健康的人。</p>
+  <div class="hero-actions"><a class="btn primary" href="#services">探索专业方向 ↗</a><a class="btn ghost" href="#about">认识梁浩</a></div>
+  <div class="metrics"><div class="metric"><strong>01</strong><small>科学循证</small></div><div class="metric"><strong>02</strong><small>个体化管理</small></div><div class="metric"><strong>03</strong><small>长期健康</small></div></div>
+ </div>
+ <div class="visual reveal">
+  <div class="orb"><div class="heart">♥</div><div class="pulse"></div></div>
+  <div class="float-card fc1"><div class="fc-icon">⌁</div><b>HEALTH FIRST</b><small>把健康放在每一天</small></div>
+  <div class="float-card fc2"><div class="fc-icon">✚</div><b>科学管理</b><small>饮食 · 运动 · 监测</small></div>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <div class="section-head reveal"><div><div class="kicker">WHAT I FOCUS ON</div><h2>关注的不只是血糖数值</h2></div><p>从日常生活方式到长期风险管理，建立更全面、更可持续的健康认知。</p></div>
+ <div class="grid3">
+  <article class="card reveal"><div class="card-icon">⌁</div><h3>血糖健康管理</h3><p>认识血糖监测指标，理解空腹血糖、餐后血糖与糖化血红蛋白的意义，关注长期变化趋势。</p></article>
+  <article class="card reveal"><div class="card-icon">◈</div><h3>科学饮食指导</h3><p>了解膳食结构、碳水化合物与食物份量，探索更容易坚持的日常饮食方式。</p></article>
+  <article class="card reveal"><div class="card-icon">↗</div><h3>运动与生活方式</h3><p>关注规律身体活动、体重管理、睡眠与压力调节，让健康习惯融入真实生活。</p></article>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="about">
+  <div class="profile-art reveal"><div class="avatar">梁</div><div class="profile-tag">PERSONAL HEALTHCARE PROFILE · 2026</div></div>
+  <div class="about-copy reveal"><div class="kicker">ABOUT LIANG HAO</div><h2>你好，我是梁浩。</h2><p>我希望把专业、可靠的糖尿病健康知识，转化成每个人都能理解并实践的日常行动。比起复杂的术语，我更重视清晰的解释、科学的依据，以及真正能够长期坚持的健康习惯。</p><p>本网站用于个人介绍与健康科普展示。专业资质、执业机构及联系方式请以本人真实信息为准。</p>
+   <div class="facts"><div class="fact"><b>循证为先</b><span>重视权威指南与科学证据</span></div><div class="fact"><b>以人为本</b><span>尊重个体差异与实际需求</span></div><div class="fact"><b>持续学习</b><span>关注医学与健康管理进展</span></div><div class="fact"><b>长期主义</b><span>重视可持续的生活方式</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="science">
+ <div class="section-head reveal"><div><div class="kicker">HEALTH KNOWLEDGE</div><h2>把复杂知识，讲得简单一点</h2></div><p>健康科普不能替代诊疗，但可以帮助我们提出更好的问题，做出更明智的健康选择。</p></div>
+ <div class="timeline">
+  <div class="step reveal"><div class="step-num">01 / UNDERSTAND</div><h3>先理解指标</h3><p>血糖监测结果需要结合检测时间、身体状况和医生建议综合解读，不宜只凭单次数值判断。</p></div>
+  <div class="step reveal"><div class="step-num">02 / BUILD HABITS</div><h3>再建立习惯</h3><p>规律饮食、适量运动、充足睡眠与按医嘱用药，是长期管理中值得重视的环节。</p></div>
+  <div class="step reveal"><div class="step-num">03 / KEEP TRACK</div><h3>持续随访</h3><p>记录指标变化和生活方式调整情况，定期与专业医务人员沟通，及时优化管理方案。</p></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="quote reveal"><h2>“健康管理不是一次短跑，<br>而是一场值得认真对待的长期旅程。”</h2><p>LIANG HAO · DIABETES HEALTH EDUCATION</p></div>
+</section>
+
+<section class="section" id="contact">
+ <div class="contact">
+  <div class="reveal"><div class="kicker">GET IN TOUCH</div><h2 style="font-size:42px;margin:14px 0">保持联系。<br><span style="color:var(--cyan)">让健康交流发生。</span></h2><p style="color:#9ab0bd;line-height:2;font-size:14px">欢迎围绕糖尿病健康科普、生活方式管理与内容合作进行交流。请在右侧填写信息（演示表单，不会真实发送）。</p><p class="disclaimer">健康提示：本网站内容仅用于一般健康教育，不构成诊断、治疗或个体化医疗建议。出现不适或需要调整药物时，请咨询具备资质的医务人员。</p></div>
+  <form class="contact-box reveal" id="contactForm"><div class="kicker">SEND A MESSAGE</div><label>你的称呼</label><input required placeholder="怎么称呼你？"><label>联系邮箱</label><input type="email" required placeholder="name@example.com"><label>交流内容</label><textarea required placeholder="简单介绍你想交流的内容……"></textarea><button type="submit">提交留言 ↗</button><p id="formMsg" class="disclaimer" aria-live="polite"></p></form>
+ </div>
+</section>
+</main>
+<footer><span>© 2026 LIANG HAO · DIABETES HEALTH</span><span>科学 · 专业 · 温度</span><span>个人展示网站</span></footer>
+</div>
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); observer.unobserve(entry.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('formMsg').textContent='演示提交成功！当前表单尚未连接后端，信息不会被发送。';
+ e.target.reset();
+});
+</script>
+</body>
+</html>
